@@ -1,2 +1,2 @@
-Penjumlahan, pengurangan, perkalian, dan pembagian`
+Proyek latihan praktikum Git (kelompok Informatika).
 - Perpangkatan
